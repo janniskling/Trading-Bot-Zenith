@@ -23,3 +23,9 @@
 | AAPL | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.7x avg, RSI 52.4 |
 | PYPL | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.8x avg, RSI 58.1 |
 | AMZN | 65/100 | watch_for_entry | Above EMA50, Volume 1.2x avg, RSI 53.8 |
+
+## Midday Check
+*14:00 UTC*
+
+Positionen geprüft: 11
+Aktionen: 0
