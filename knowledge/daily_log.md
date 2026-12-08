@@ -1,31 +1,25 @@
-# Daily Log – 2026-12-04
+# Daily Log – 2026-12-08
 
 
 ## Pre-Market Research
-*19:32 UTC*
+*01:23 UTC*
 
-**Marktstimmung:** Bearish (SPY -1.1%, QQQ -2.0%)
-**Futures:** SPY: -1.1% | QQQ: -2.0%
+**Marktstimmung:** Bearish (SPY -0.4%, QQQ -0.8%)
+**Futures:** SPY: -0.4% | QQQ: -0.8%
 
 **News-Zusammenfassung:**
 **U:**
-  - [marketwatch] Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline
-  - [marketwatch] ‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?
-  - [marketwatch] Why has the stock market’s most famous predictor failed?
+  - [marketwatch] How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst
+  - [marketwatch] How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours
+  - [marketwatch] My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?
+**META:**
+  - [marketwatch] Why Meta’s stock is bucking the tech sector’s weakness and charming investors
 
 **Top-Kandidaten:**
 | Symbol | Score | Aktion | Grund |
 |--------|-------|--------|-------|
-| SNAP | 100/100 | watch_for_entry | EMA bullish crossover, Above EMA50, Volume 0.7x avg, RSI 53.2 |
-| SYM | 100/100 | watch_for_entry | EMA bullish crossover, Above EMA50, Volume 1.0x avg, RSI 57.9 |
-| AAPL | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.7x avg, RSI 47.8 |
-| TSLA | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.7x avg, RSI 62.8 |
-| AMZN | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.6x avg, RSI 51.0 |
-
-## Nightly Reflection
-*02:42 UTC*
-
-**1 neue Lernerkenntnisse**
-
-**Neue Erkenntnisse:**
-- Reflection error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
+| META | 100/100 | watch_for_entry | EMA bullish crossover, Above EMA50, Volume 1.2x avg, RSI 55.1 |
+| AAPL | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.6x avg, RSI 50.8 |
+| PYPL | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.7x avg, RSI 50.6 |
+| SYM | 75/100 | watch_for_entry | EMA bullish crossover, Volume 1.3x avg, RSI 47.1 |
+| U | 60/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, RSI 55.7 |
