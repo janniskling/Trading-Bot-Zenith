@@ -23,3 +23,9 @@
 | PYPL | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.7x avg, RSI 50.6 |
 | SYM | 75/100 | watch_for_entry | EMA bullish crossover, Volume 1.3x avg, RSI 47.1 |
 | U | 60/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, RSI 55.7 |
+
+## Midday Check
+*05:17 UTC*
+
+Positionen geprüft: 11
+Aktionen: 0
