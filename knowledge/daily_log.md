@@ -21,3 +21,9 @@
 | SYM | 75/100 | watch_for_entry | EMA bullish crossover, Volume 0.6x avg, RSI 43.6 |
 | CRSP | 75/100 | watch_for_entry | EMA bullish crossover, Volume 1.3x avg, RSI 52.2 |
 | AAPL | 60/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, RSI 53.5 |
+
+## Midday Check
+*06:20 UTC*
+
+Positionen geprüft: 11
+Aktionen: 0
