@@ -21,3 +21,9 @@
 | CRSP | 75/100 | watch_for_entry | EMA bullish crossover, Volume 0.9x avg, RSI 46.5 |
 | AAPL | 40/100 | watch_for_entry | Volume 1.0x avg, RSI 42.7 |
 | AMZN | 40/100 | watch_for_entry | Volume 0.7x avg, RSI 44.5 |
+
+## Midday Check
+*08:08 UTC*
+
+Positionen geprüft: 11
+Aktionen: 0
