@@ -23,3 +23,9 @@
 | TSLA | 40/100 | watch_for_entry | Volume 1.5x avg, RSI 43.9 |
 | AMZN | 40/100 | watch_for_entry | Volume 0.8x avg, RSI 47.5 |
 | QQQ | 40/100 | watch_for_entry | Volume 0.7x avg, RSI 40.6 |
+
+## Midday Check
+*12:54 UTC*
+
+Positionen geprüft: 11
+Aktionen: 0
