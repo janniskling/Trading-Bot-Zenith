@@ -25,3 +25,8 @@
 | TSLA | 40/100 | watch_for_entry | Volume 0.8x avg, RSI 44.5 |
 | AMZN | 40/100 | watch_for_entry | Volume 1.1x avg, RSI 44.9 |
 | QQQ | 40/100 | watch_for_entry | Volume 1.0x avg, RSI 44.1 |
+
+## Market Open – Marktfilter
+*18:35 UTC*
+
+🚫 SPY unter EMA-200 — Bärenmarkt erkannt, kein Trading heute
