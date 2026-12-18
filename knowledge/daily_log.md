@@ -21,3 +21,8 @@
 | AMZN | 65/100 | watch_for_entry | Above EMA50, Volume 0.9x avg, RSI 53.4 |
 | AMD | 65/100 | watch_for_entry | Above EMA50, Volume 1.1x avg, RSI 56.9 |
 | NVDA | 40/100 | watch_for_entry | Volume 0.9x avg, RSI 43.9 |
+
+## Market Open – Marktfilter
+*18:19 UTC*
+
+🚫 SPY unter EMA-200 — Bärenmarkt erkannt, kein Trading heute
