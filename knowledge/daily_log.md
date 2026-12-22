@@ -23,3 +23,26 @@
 | AMD | 100/100 | watch_for_entry | EMA bullish crossover, Above EMA50, Volume 0.7x avg, RSI 57.7 |
 | SNAP | 100/100 | watch_for_entry | EMA bullish crossover, Above EMA50, Volume 0.8x avg, RSI 53.8 |
 | CLS | 75/100 | watch_for_entry | EMA bullish crossover, Volume 0.7x avg, RSI 57.2 |
+
+## Market Close – Tagesabschluss
+*02:01 UTC*
+
+**Portfolio:** 98,984.38€ (+0.12%)
+**Benchmark (URTH/MSCI World):** +nan% | **Alpha heute:** +nan%
+**Cash:** -46,473.35€ (-47.0%)
+**Offene Positionen:** 11
+**Trades heute:** 0/5
+**Unrealisierter P&L:** +122.84€
+
+**Positionen:**
+  - AAPL: +2194.71€ (+14.7%) | 50 Stk @ 298.86
+  - AMZN: +61.60€ (+0.4%) | 55 Stk @ 268.24
+  - GOOG: -3921.67€ (-27.0%) | 37 Stk @ 393.14
+  - MSFT: +2001.96€ (+13.7%) | 36 Stk @ 404.86
+  - MU: +1530.48€ (+15.9%) | 14 Stk @ 685.58
+  - NVDA: -5086.72€ (-36.0%) | 64 Stk @ 221.08
+  - QQQ: -472.80€ (-3.4%) | 20 Stk @ 702.04
+  - SPY: -64.96€ (-0.5%) | 19 Stk @ 735.85
+  - TMC: -5842.88€ (-64.2%) | 1627 Stk @ 5.59
+  - TSLA: -1757.11€ (-12.0%) | 33 Stk @ 445.25
+  - U: +11480.22€ (+104.8%) | 414 Stk @ 26.47
