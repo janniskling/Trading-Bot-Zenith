@@ -49,3 +49,11 @@
   - TMC: -5697.10€ (-62.6%) | 1627 Stk @ 5.59
   - TSLA: -1737.97€ (-11.8%) | 33 Stk @ 445.25
   - U: +10383.12€ (+94.7%) | 414 Stk @ 26.47
+
+## Nightly Reflection
+*00:51 UTC*
+
+**1 neue Lernerkenntnisse**
+
+**Neue Erkenntnisse:**
+- Reflection error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
