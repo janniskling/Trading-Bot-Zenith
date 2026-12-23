@@ -26,3 +26,26 @@
 *19:59 UTC*
 
 🚫 SPY unter EMA-200 — Bärenmarkt erkannt, kein Trading heute
+
+## Market Close – Tagesabschluss
+*00:18 UTC*
+
+**Portfolio:** 97,288.92€ (-1.62%)
+**Benchmark (URTH/MSCI World):** -0.21% | **Alpha heute:** -1.41%
+**Cash:** -46,473.35€ (-47.8%)
+**Offene Positionen:** 11
+**Trades heute:** 0/5
+**Unrealisierter P&L:** -1572.62€
+
+**Positionen:**
+  - AAPL: +2119.71€ (+14.2%) | 50 Stk @ 298.86
+  - AMZN: +264.55€ (+1.8%) | 55 Stk @ 268.24
+  - GOOG: -3926.81€ (-27.0%) | 37 Stk @ 393.14
+  - MSFT: +1924.20€ (+13.2%) | 36 Stk @ 404.86
+  - MU: +1324.40€ (+13.8%) | 14 Stk @ 685.58
+  - NVDA: -5448.32€ (-38.5%) | 64 Stk @ 221.08
+  - QQQ: -644.45€ (-4.6%) | 20 Stk @ 702.04
+  - SPY: -133.95€ (-1.0%) | 19 Stk @ 735.85
+  - TMC: -5697.10€ (-62.6%) | 1627 Stk @ 5.59
+  - TSLA: -1737.97€ (-11.8%) | 33 Stk @ 445.25
+  - U: +10383.12€ (+94.7%) | 414 Stk @ 26.47
