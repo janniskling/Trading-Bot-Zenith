@@ -21,3 +21,8 @@
 | AMZN | 80/100 | watch_for_entry | EMA bullish crossover, Above EMA50, RSI 63.4 |
 | QQQ | 80/100 | watch_for_entry | EMA bullish crossover, Above EMA50, RSI 55.7 |
 | AMD | 80/100 | watch_for_entry | EMA bullish crossover, Above EMA50, RSI 52.5 |
+
+## Market Open – Orders
+*20:56 UTC*
+
+Keine Orders platziert.
