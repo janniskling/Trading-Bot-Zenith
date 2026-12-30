@@ -26,3 +26,26 @@
 *20:56 UTC*
 
 Keine Orders platziert.
+
+## Market Close – Tagesabschluss
+*01:16 UTC*
+
+**Portfolio:** 97,988.90€ (-0.89%)
+**Benchmark (URTH/MSCI World):** +nan% | **Alpha heute:** +nan%
+**Cash:** -46,473.35€ (-47.4%)
+**Offene Positionen:** 11
+**Trades heute:** 0/5
+**Unrealisierter P&L:** -872.64€
+
+**Positionen:**
+  - AAPL: +2207.21€ (+14.8%) | 50 Stk @ 298.86
+  - AMZN: +331.10€ (+2.2%) | 55 Stk @ 268.24
+  - GOOG: -4151.77€ (-28.5%) | 37 Stk @ 393.14
+  - MSFT: +2057.76€ (+14.1%) | 36 Stk @ 404.86
+  - MU: +397.88€ (+4.1%) | 14 Stk @ 685.58
+  - NVDA: -5198.72€ (-36.7%) | 64 Stk @ 221.08
+  - QQQ: -537.40€ (-3.8%) | 20 Stk @ 702.04
+  - SPY: +9.88€ (+0.1%) | 19 Stk @ 735.85
+  - TMC: -5159.54€ (-56.7%) | 1627 Stk @ 5.59
+  - TSLA: -2019.46€ (-13.7%) | 33 Stk @ 445.25
+  - U: +11190.42€ (+102.1%) | 414 Stk @ 26.47
