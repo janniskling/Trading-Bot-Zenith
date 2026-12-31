@@ -21,3 +21,8 @@
 | SNAP | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 1.1x avg, RSI 58.6 |
 | U | 80/100 | watch_for_entry | EMA9 > EMA21 (no fresh cross), Above EMA50, Volume 0.6x avg, RSI 56.7 |
 | SPY | 75/100 | watch_for_entry | EMA bullish crossover, Volume 0.8x avg, RSI 50.8 |
+
+## Market Open – Marktfilter
+*20:39 UTC*
+
+🚫 SPY unter EMA-200 — Bärenmarkt erkannt, kein Trading heute
