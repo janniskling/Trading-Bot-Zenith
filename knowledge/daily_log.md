@@ -26,3 +26,11 @@
 *20:39 UTC*
 
 🚫 SPY unter EMA-200 — Bärenmarkt erkannt, kein Trading heute
+
+## Nightly Reflection
+*01:44 UTC*
+
+**1 neue Lernerkenntnisse**
+
+**Neue Erkenntnisse:**
+- Reflection error: 404 This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).
